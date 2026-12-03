@@ -68,9 +68,9 @@ public List<String> detectIpBursts(
 З кореня цього проєкту в PowerShell:
 
 ```powershell
-.\gradlew.bat clean build
-.\gradlew.bat test --rerun-tasks
-.\gradlew.bat run
+java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain clean build
+java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain test --rerun-tasks
+java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain run
 ```
 
 Linux або macOS:
@@ -116,7 +116,6 @@ lab3-security-streams/
 ├── build.gradle
 ├── settings.gradle
 ├── gradlew
-├── gradlew.bat
 ├── gradle/
 │   ├── libs.versions.toml
 │   └── wrapper/

@@ -25,6 +25,20 @@ application {
     mainClass = 'ua.kpi.comsys.streams.SecurityLogDemo'
 }
 
+tasks.named('startScripts') {
+    doLast {
+        delete windowsScript
+    }
+}
+
+distributions {
+    main {
+        contents {
+            exclude '**/*.bat'
+        }
+    }
+}
+
 dependencies {
     testImplementation platform(libs.junit.bom)
     testImplementation libs.junit.jupiter

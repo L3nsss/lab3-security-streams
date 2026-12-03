@@ -30,9 +30,9 @@ Windows PowerShell:
 
 ```powershell
 cd lab3-security-streams
-.\gradlew.bat clean build
-.\gradlew.bat test
-.\gradlew.bat run
+java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain clean build
+java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain test
+java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain run
 ```
 
 Linux або macOS:
